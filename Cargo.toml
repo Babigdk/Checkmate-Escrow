@@ -2,6 +2,7 @@
 members = [
     "contracts/escrow",
     "contracts/oracle",
+    "services/ledger-backfill",
 ]
 resolver = "2"
 
